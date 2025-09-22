@@ -67,3 +67,7 @@ Networking → Secure VPC, NACLs, Security Groups, service mesh if needed.
 Storage → Encrypt persistent volumes and object stores.
 
 Monitoring & Detection → Cloud-native tools (CloudTrail, GuardDuty) integrated with k8s.
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f2370324-209b-4c19-84e6-9bd1e1dd6420" />
+
