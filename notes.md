@@ -71,3 +71,6 @@ Monitoring & Detection → Cloud-native tools (CloudTrail, GuardDuty) integrated
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f2370324-209b-4c19-84e6-9bd1e1dd6420" />
 
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/592387d7-6103-4eca-9315-5f2ef6e885a0" />
+
+
